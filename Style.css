@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif ;
+    display: flex ;
+    justify-content: center ;
+    align-items: center ;
+    height: 100vh ;
+    background: #f0f0f0;
+}
+.container {
+    text-align: center ;
+    background: white ;
+    padding: 30px ;
+    border-radius: 10px ;
+    box-shadow: 0 4px 10px rgba(red, green, blue, alpha) ;
+    width: 400px ;
+    animation: fadeIn 0.7s ease-in-out;
+}
+#display {
+    font-size: 48px ;
+    margin-bottom: 20px ;
+    font-weight: bold ;
+}
+/* Number animation */
+.animate {
+    animation: pop 0.25s ease-in-out;
+}
+@keyframes pop {
+    0% {
+        transform: scale(0.8);
+        opacity: 0.3;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+button {
+    padding: 10px 20px;
+    margin: 5px ;
+    border: none;
+    font-size: 16px ;
+    border-radius: 5px ;
+    cursor: pointer ;
+    transition: 0.2s ;
+}
+.btn-inc {
+    background: #4cAF50 ;
+    color: white ;
+}
+.btn-dec {
+    background: #f44336 ;
+    color: white ;
+}
+.btn-reset {
+    background: #555 ;
+    color: white ;
+}
+button:hover {
+    opacity: 0.85 ;
+}
